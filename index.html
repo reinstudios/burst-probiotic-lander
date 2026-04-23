@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burst Oral Probiotics — 8 Reasons They Work When Nothing Else Has</title>
+  <meta name="description" content="Restore fresh breath with BLIS K12 + M18 at 6 billion CFU. Recommended by 40,000+ dental professionals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #FAF7F2;
+      color: #1a1a2e;
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; font-family: inherit; }
+
+    :root {
+      --purple: #370078;
+      --purple-deep: #280059;
+      --yellow: #FFDD00;
+      --yellow-hover: #e8c900;
+      --cream: #FAF7F2;
+      --cream-dark: #F2EDE5;
+      --lavender: #F0EAFF;
+      --lavender-deep: #E4DAFF;
+      --white: #FFFFFF;
+      --text: #1a1a2e;
+      --text-mid: #4a4a5a;
+      --text-light: #7a7a8a;
+      --border: #E8E2D8;
+      --radius: 12px;
+      --radius-lg: 20px;
+      --radius-full: 999px;
+    }
+
+    /* ── Layout ── */
+    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 0; }
+    .section--lavender { background: var(--lavender); }
+    .section--purple { background: var(--purple); color: var(--white); }
+    .section--white { background: var(--white); }
+
+    /* ── Typography ── */
+    .eyebrow {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 2.5px; color: var(--purple); margin-bottom: 14px;
+      display: block;
+    }
+    .section--purple .eyebrow { color: rgba(255,255,255,0.5); }
+    h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 900; line-height: 1.12; color: var(--purple); letter-spacing: -0.5px; }
+    h2 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; line-height: 1.15; color: var(--purple); letter-spacing: -0.3px; }
+    .section--purple h2 { color: var(--white); }
+    h3 { font-size: 20px; font-weight: 700; line-height: 1.3; color: var(--purple); }
+    .body-lg { font-size: 17px; line-height: 1.75; color: var(--text-mid); }
+    .body-md { font-size: 15px; line-height: 1.7; color: var(--text-mid); }
+
+    /* ── CTA Button ── */
+    .cta {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--yellow); color: var(--purple); font-weight: 700;
+      font-size: 16px; padding: 18px 40px; border-radius: var(--radius-full);
+      transition: all 0.2s ease; text-align: center;
+      box-shadow: 0 4px 20px rgba(255, 221, 0, 0.25);
+    }
+    .cta:hover { background: var(--yellow-hover); transform: translateY(-1px); box-shadow: 0 6px 28px rgba(255, 221, 0, 0.35); }
+    .cta--full { width: 100%; }
+    .cta .arrow { transition: transform 0.2s; }
+    .cta:hover .arrow { transform: translateX(4px); }
+
+    /* ── Placeholder Images ── */
+    .img-placeholder {
+      background: var(--cream-dark);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 300px;
+      color: var(--text-light); font-size: 13px; font-weight: 500;
+      text-align: center; padding: 20px;
+    }
+    .img-placeholder img {
+      width: 100%; height: 100%; object-fit: cover;
+      position: absolute; top: 0; left: 0;
+      border-radius: var(--radius-lg);
+    }
+
+    /* ═══════════════════════════════════
+       HERO
+    ═══════════════════════════════════ */
+    .hero { padding: 60px 0 80px; }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr; gap: 40px;
+    }
+    .hero-image .img-placeholder { min-height: 400px; border-radius: var(--radius-lg); }
+    .hero-content { display: flex; flex-direction: column; justify-content: center; }
+    .hero h1 { margin-bottom: 20px; }
+    .hero-sub { font-size: 17px; line-height: 1.75; color: var(--text-mid); margin-bottom: 28px; }
+    .hero .cta { margin-bottom: 20px; }
+    .hero-trust {
+      font-size: 13px; color: var(--text-light); line-height: 1.6;
+    }
+    .hero-trust span { margin: 0 6px; color: var(--border); }
+
+    @media (min-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr 1fr; gap: 60px; }
+      .hero-image { order: 1; }
+      .hero-content { order: 2; }
+    }
+
+    /* ═══════════════════════════════════
+       BENEFIT SECTIONS (1-4)
+       Alternating image/copy layout
+    ═══════════════════════════════════ */
+    .benefit { padding: 60px 0; border-top: 1px solid var(--border); }
+    .benefit-grid {
+      display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center;
+    }
+    .benefit-image .img-placeholder { min-height: 360px; }
+    .benefit-copy {}
+    .benefit-num {
+      font-size: 13px; font-weight: 800; color: var(--purple);
+      margin-bottom: 6px; display: block;
+    }
+    .benefit h2 { margin-bottom: 16px; }
+    .benefit .body-lg { margin-bottom: 24px; }
+
+    /* Ingredient chips */
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius-full); padding: 8px 16px;
+      font-size: 13px; font-weight: 600; color: var(--purple);
+    }
+    .section--lavender .chip { background: var(--white); border-color: var(--lavender-deep); }
+
+    @media (min-width: 900px) {
+      .benefit-grid { grid-template-columns: 1fr 1fr; gap: 60px; }
+      /* Odd: image left, copy right */
+      .benefit--odd .benefit-image { order: 1; }
+      .benefit--odd .benefit-copy { order: 2; }
+      /* Even: copy left, image right */
+      .benefit--even .benefit-image { order: 2; }
+      .benefit--even .benefit-copy { order: 1; }
+    }
+
+    /* ═══════════════════════════════════
+       DENTAL EXPERTS
+    ═══════════════════════════════════ */
+    .experts { padding: 80px 0; background: var(--white); }
+    .experts-header { text-align: center; max-width: 680px; margin: 0 auto 48px; }
+    .experts-header h2 { margin-bottom: 16px; }
+    .experts-header p { font-size: 16px; color: var(--text-mid); line-height: 1.7; }
+    .experts-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
+    }
+    .expert-card {
+      background: var(--cream); border-radius: var(--radius-lg); padding: 28px 24px;
+      text-align: center; border: 1px solid var(--border);
+    }
+    .expert-photo {
+      width: 80px; height: 80px; border-radius: 50%;
+      background: var(--cream-dark); margin: 0 auto 16px;
+      overflow: hidden;
+    }
+    .expert-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .expert-card .name { font-size: 16px; font-weight: 700; color: var(--purple); margin-bottom: 2px; }
+    .expert-card .title { font-size: 13px; color: var(--text-mid); margin-bottom: 4px; }
+    .expert-card .location { font-size: 12px; color: var(--text-light); margin-bottom: 12px; }
+    .expert-card .quote {
+      font-size: 14px; font-style: italic; color: var(--text-mid); line-height: 1.6;
+    }
+
+    @media (min-width: 768px) {
+      .experts-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (min-width: 1024px) {
+      .experts-grid { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    }
+
+    /* ═══════════════════════════════════
+       SECTION 5 — CLINICALLY PROVEN (Stat Block)
+    ═══════════════════════════════════ */
+    .proven { padding: 80px 0; }
+    .proven-grid {
+      display: grid; grid-template-columns: 1fr; gap: 40px;
+    }
+    .proven-copy {}
+    .proven-copy h2 { margin-bottom: 16px; }
+    .proven-copy .body-lg { margin-bottom: 24px; }
+
+    .stat-block {
+      background: var(--purple); border-radius: var(--radius-lg);
+      padding: 40px 32px; color: var(--white);
+    }
+    .stat-block-title {
+      font-size: 14px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.5px; color: var(--yellow); margin-bottom: 28px;
+      text-align: center;
+    }
+    .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .stat-item { text-align: center; }
+    .stat-num { font-size: clamp(36px, 7vw, 52px); font-weight: 900; color: var(--white); line-height: 1; margin-bottom: 8px; }
+    .stat-label { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+    .stat-fine { font-size: 11px; color: rgba(255,255,255,0.35); margin-top: 20px; text-align: center; }
+
+    .proven-below { margin-top: 48px; }
+    .proven-below h3 { margin-bottom: 12px; }
+    .proven-below .body-md { margin-bottom: 20px; }
+
+    .badge-strip {
+      display: flex; flex-wrap: wrap; gap: 10px;
+    }
+    .badge {
+      background: var(--white); border: 1px solid var(--border);
+      border-radius: var(--radius-full); padding: 8px 16px;
+      font-size: 12px; font-weight: 600; color: var(--text-mid);
+    }
+
+    @media (min-width: 900px) {
+      .proven-grid { grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    }
+
+    /* ═══════════════════════════════════
+       SECTION 6 — INGREDIENTS GRID
+    ═══════════════════════════════════ */
+    .ingredients { padding: 80px 0; background: var(--white); }
+    .ingredients-header { text-align: center; max-width: 600px; margin: 0 auto 48px; }
+    .ingredients-header h2 { margin-bottom: 8px; }
+    .ingredients-grid {
+      display: grid; grid-template-columns: 1fr; gap: 16px;
+    }
+    .ingredient-card {
+      background: var(--cream); border-radius: var(--radius-lg);
+      overflow: hidden; border: 1px solid var(--border);
+    }
+    .ingredient-card .card-img {
+      height: 180px; background: var(--cream-dark);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-light); font-size: 12px;
+      overflow: hidden;
+    }
+    .ingredient-card .card-img img { width: 100%; height: 100%; object-fit: cover; }
+    .ingredient-card .card-body { padding: 20px; }
+    .ingredient-card h3 { font-size: 16px; margin-bottom: 4px; }
+    .ingredient-card .card-sub { font-size: 13px; font-weight: 600; color: var(--purple); margin-bottom: 8px; }
+    .ingredient-card p { font-size: 14px; color: var(--text-mid); line-height: 1.6; }
+
+    @media (min-width: 640px) { .ingredients-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .ingredients-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+
+    /* ═══════════════════════════════════
+       SECTION 7 — SIMPLICITY (3 Steps)
+    ═══════════════════════════════════ */
+    .simplicity { padding: 80px 0; }
+    .simplicity-header { text-align: center; max-width: 600px; margin: 0 auto 48px; }
+    .simplicity-header h2 { margin-bottom: 8px; }
+    .steps-row {
+      display: grid; grid-template-columns: 1fr; gap: 24px;
+    }
+    .step-card { text-align: center; }
+    .step-card .step-img {
+      height: 240px; background: var(--cream-dark); border-radius: var(--radius-lg);
+      margin-bottom: 20px; display: flex; align-items: center; justify-content: center;
+      color: var(--text-light); font-size: 12px;
+      overflow: hidden;
+    }
+    .step-card .step-img img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg); }
+    .step-card .step-num-label {
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.5px; color: var(--purple); margin-bottom: 8px;
+    }
+    .step-card h3 { font-size: 18px; margin-bottom: 8px; }
+    .step-card p { font-size: 14px; color: var(--text-mid); line-height: 1.6; max-width: 320px; margin: 0 auto; }
+    .simplicity-note {
+      max-width: 680px; margin: 40px auto 0; text-align: center;
+      font-size: 16px; color: var(--text-mid); line-height: 1.7;
+      padding: 24px 28px; background: var(--white); border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+    }
+
+    @media (min-width: 768px) { .steps-row { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+
+    /* ═══════════════════════════════════
+       SECTION 8 — TASTE
+    ═══════════════════════════════════ */
+    .taste { padding: 80px 0; background: var(--white); }
+    .taste-inner { max-width: 680px; margin: 0 auto; text-align: center; }
+    .taste-inner h2 { margin-bottom: 16px; }
+    .taste-inner .body-lg { margin-bottom: 32px; }
+    .taste-img {
+      width: 100%; min-height: 320px; background: var(--cream-dark);
+      border-radius: var(--radius-lg);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-light); font-size: 13px;
+      overflow: hidden;
+    }
+    .taste-img img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg); }
+
+    /* ═══════════════════════════════════
+       REVIEWS
+    ═══════════════════════════════════ */
+    .reviews-section { padding: 80px 0; }
+    .reviews-header { text-align: center; margin-bottom: 48px; }
+    .reviews-header h2 { margin-bottom: 8px; }
+    .reviews-grid {
+      display: grid; grid-template-columns: 1fr; gap: 20px;
+    }
+    .review-card {
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 28px 24px; border: 1px solid var(--border);
+    }
+    .review-card .stars { color: var(--yellow); font-size: 18px; letter-spacing: 2px; margin-bottom: 14px; }
+    .review-card blockquote {
+      font-size: 15px; line-height: 1.7; color: var(--text); margin-bottom: 16px;
+      font-style: normal;
+    }
+    .review-card .reviewer {
+      font-size: 13px; font-weight: 700; color: var(--purple);
+      text-transform: uppercase; letter-spacing: 0.5px;
+    }
+
+    @media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    /* ═══════════════════════════════════
+       OFFER STACK
+    ═══════════════════════════════════ */
+    .offer { padding: 80px 0; background: var(--white); }
+    .offer-inner { max-width: 720px; margin: 0 auto; }
+    .offer h2 { margin-bottom: 8px; }
+    .offer-sub { font-size: 16px; color: var(--text-mid); margin-bottom: 32px; }
+
+    .offer-table {
+      width: 100%; border-collapse: collapse; margin-bottom: 32px;
+    }
+    .offer-table th {
+      text-align: left; font-size: 12px; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 1px; color: var(--text-light);
+      padding: 0 0 12px; border-bottom: 2px solid var(--border);
+    }
+    .offer-table th:last-child { text-align: right; }
+    .offer-table th:nth-child(2) { text-align: right; }
+    .offer-table td {
+      padding: 14px 0; border-bottom: 1px solid var(--border);
+      font-size: 15px; color: var(--text);
+    }
+    .offer-table td:nth-child(2) { text-align: right; color: var(--text-light); text-decoration: line-through; }
+    .offer-table td:last-child { text-align: right; font-weight: 700; color: var(--purple); }
+    .offer-table .free { color: var(--purple); font-weight: 700; text-decoration: none; }
+    .offer-table tr:last-child td { border-bottom: 2px solid var(--purple); font-weight: 800; }
+
+    .offer-cta { text-align: center; margin-bottom: 16px; }
+    .offer-fine { text-align: center; font-size: 13px; color: var(--text-light); margin-bottom: 24px; }
+    .offer-subs {
+      background: var(--cream); border-radius: var(--radius); padding: 20px 24px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    }
+    .offer-subs .sub-option { font-size: 15px; color: var(--text); }
+    .offer-subs .sub-option strong { color: var(--purple); }
+    .offer-subs .sub-option .save { font-size: 11px; background: var(--yellow); color: var(--purple); padding: 2px 8px; border-radius: var(--radius-full); font-weight: 700; margin-left: 6px; }
+
+    /* ═══════════════════════════════════
+       FAQ
+    ═══════════════════════════════════ */
+    .faq { padding: 80px 0; }
+    .faq h2 { margin-bottom: 32px; }
+    .faq-list {}
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item:first-child { border-top: 1px solid var(--border); }
+    .faq-q {
+      width: 100%; padding: 20px 0; font-size: 16px; font-weight: 600;
+      color: var(--text); background: transparent; text-align: left;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      line-height: 1.45;
+    }
+    .faq-q:hover { color: var(--purple); }
+    .faq-icon {
+      flex-shrink: 0; font-size: 22px; font-weight: 300; color: var(--purple);
+      transition: transform 0.25s;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-a-inner { padding: 0 0 20px; font-size: 15px; color: var(--text-mid); line-height: 1.75; }
+
+    /* ═══════════════════════════════════
+       FINAL CTA
+    ═══════════════════════════════════ */
+    .final-cta {
+      padding: 80px 0;
+      background: var(--purple); color: var(--white); text-align: center;
+    }
+    .final-cta h2 { color: var(--white); margin-bottom: 16px; }
+    .final-cta .body-lg { color: rgba(255,255,255,0.8); max-width: 560px; margin: 0 auto 32px; }
+    .final-cta .cta { box-shadow: 0 4px 24px rgba(255,221,0,0.3); }
+
+    /* ═══════════════════════════════════
+       STICKY BAR (mobile only)
+    ═══════════════════════════════════ */
+    .sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 100;
+      background: var(--white); border-top: 1px solid var(--border);
+      padding: 12px 20px; box-shadow: 0 -4px 20px rgba(0,0,0,0.06);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      transform: translateY(100%); transition: transform 0.3s ease;
+    }
+    .sticky-bar.show { transform: translateY(0); }
+    .sticky-bar .s-text { font-size: 13px; color: var(--text-mid); }
+    .sticky-bar .s-text strong { font-size: 18px; color: var(--purple); display: block; line-height: 1.2; }
+    .sticky-bar .cta { padding: 12px 24px; font-size: 14px; }
+    @media (min-width: 900px) { .sticky-bar { display: none; } }
+    body.has-sticky { padding-bottom: 64px; }
+    @media (min-width: 900px) { body.has-sticky { padding-bottom: 0; } }
+  </style>
+</head>
+<body>
+
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero section" id="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-image">
+        <div class="img-placeholder">
+          <img src="https://burstoralcare.com/cdn/shop/files/When_mouthwash_doesn_t_help_this_does._6bb99a9c-4f2e-4708-a6bb-4c6f481c63e3.png?v=1772742843&width=1920" alt="When mouthwash doesn't help, this does — confident lifestyle shot">
+        </div>
+      </div>
+      <div class="hero-content">
+        <span class="eyebrow">Fresh Breath. Supported by Science.</span>
+        <h1>Restore Fresh Breath: 8 Reasons Burst Oral Probiotics Work When Nothing Else Has</h1>
+        <p class="hero-sub">You brush. You floss. You scrape. And your breath still feels off.<br><br>It's not your hygiene. It's a missing microbe — one healthy mouths have, and yours doesn't. Burst Oral Probiotics deliver BLIS K12 and BLIS M18 at 6 billion CFU — the two strains your mouth has been missing, at the highest concentration on the market.</p>
+        <a href="#offer" class="cta">Start Restoring My Microbiome <span class="arrow">&rarr;</span></a>
+        <p class="hero-trust">Recommended by 40,000+ dental professionals <span>·</span> 85% reduced bad breath in a 4-week study <span>·</span> 60-day guarantee</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 1. FRESH BREATH ═══════════════════ -->
+<section class="benefit benefit--odd section" id="s1">
+  <div class="container">
+    <div class="benefit-grid">
+      <div class="benefit-image">
+        <div class="img-placeholder">
+          <img src="https://burstoralcare.com/cdn/shop/files/BENEFITS-DESKTOP-1.png?v=1773259113" alt="Burst benefits — fresh breath lifestyle">
+        </div>
+      </div>
+      <div class="benefit-copy">
+        <span class="eyebrow">Freshness / Long-Lasting</span>
+        <span class="benefit-num">1.</span>
+        <h2>Fresh breath that lasts hours, not minutes</h2>
+        <p class="body-lg">Mouthwash masks odor for twenty minutes. Mints last less. Burst works at the source — the live strains in each lozenge colonize your tongue and tonsils, the exact places where odor-causing bacteria have been hiding. You stop masking. Your breath actually becomes fresh.</p>
+        <div class="chips">
+          <span class="chip">BLIS K12</span>
+          <span class="chip">BLIS M18</span>
+          <span class="chip">L. salivarius</span>
+          <span class="chip">Fresh Mint</span>
+          <span class="chip">Xylitol</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 2. HEALTHY GUMS ═══════════════════ -->
+<section class="benefit benefit--even section">
+  <div class="container">
+    <div class="benefit-grid">
+      <div class="benefit-image">
+        <div class="img-placeholder">
+          <img src="https://burstoralcare.com/cdn/shop/files/BENEFITS-2-DESKTOP.png?v=1773259113" alt="Healthy gums — person smiling wide">
+        </div>
+      </div>
+      <div class="benefit-copy">
+        <span class="eyebrow">Gum Health / Oral Defense</span>
+        <span class="benefit-num">2.</span>
+        <h2>Stronger gums, from the inside</h2>
+        <p class="body-lg">Gum health isn't just about flossing harder. It's about what's living between your teeth. Burst's three-strain blend supports healthier gum tissue, reduces plaque-forming bacteria, and helps your mouth defend itself — the way it's supposed to.</p>
+        <div class="chips">
+          <span class="chip">BLIS M18</span>
+          <span class="chip">L. salivarius</span>
+          <span class="chip">Zinc</span>
+          <span class="chip">Vitamin D3</span>
+          <span class="chip">Lactoferrin</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 3. TONSIL STONE DEFENSE ═══════════════════ -->
+<section class="benefit benefit--odd section section--lavender">
+  <div class="container">
+    <div class="benefit-grid">
+      <div class="benefit-image">
+        <div class="img-placeholder">
+          <img src="https://burstoralcare.com/cdn/shop/files/RESULTS-DESKTOP_1f6d08b9-8c93-40f7-b888-70c5ea3eeb22.png?v=1775745494" alt="Burst clinical results — 85% reduced bad breath">
+        </div>
+      </div>
+      <div class="benefit-copy">
+        <span class="eyebrow">Tonsil Health / Social Confidence</span>
+        <span class="benefit-num">3.</span>
+        <h2>End the cycle of recurring stones</h2>
+        <p class="body-lg">The hard white stones in your tonsil crypts are colonies of the same odor-causing bacteria Burst targets. BLIS K12 was originally studied in children who never got strep throat — same mechanism, same crypts. Most tonsil stone customers report fewer recurrences within the first four weeks.</p>
+        <div class="chips">
+          <span class="chip">BLIS K12</span>
+          <span class="chip">BLIS M18</span>
+          <span class="chip">Zinc</span>
+          <span class="chip">Vitamin C</span>
+          <span class="chip">Selenium</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 4. THE MISSING MICROBIOME ═══════════════════ -->
+<section class="benefit benefit--even section">
+  <div class="container">
+    <div class="benefit-grid">
+      <div class="benefit-image">
+        <div class="img-placeholder">
+          <img src="https://burstoralcare.com/cdn/shop/files/Probiotics-image-2_4423232f-3ee9-4d18-adcc-a45ed429dca3.png?v=1745953156" alt="Burst Oral Probiotics product detail shot">
+        </div>
+      </div>
+      <div class="benefit-copy">
+        <span class="eyebrow">Microbiome / Restoration</span>
+        <span class="benefit-num">4.</span>
+        <h2>Put back what healthy mouths naturally have</h2>
+        <p class="body-lg">BLIS K12 was discovered in 1980s New Zealand by Professor John Tagg, who was studying children who never caught strep throat. What he found, living in their mouths, was a rare strain of <em>Streptococcus salivarius</em> these kids had and everyone else was missing. Thirty years and forty clinical trials later, that strain is in every Burst lozenge — at 6 billion CFU, the exact concentration the research tested.</p>
+        <div class="chips">
+          <span class="chip">BLIS K12</span>
+          <span class="chip">BLIS M18</span>
+          <span class="chip">L. salivarius</span>
+          <span class="chip">6 billion CFU</span>
+          <span class="chip">6 targeted strains</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ DENTAL EXPERTS ═══════════════════ -->
+<section class="experts section">
+  <div class="container">
+    <div class="experts-header">
+      <span class="eyebrow">Driven by Dental Experts</span>
+      <h2>The 40,000+ hygienists and dentists recommending Burst to their patients</h2>
+      <p>Burst was built with dental professionals, not for them. Our ambassador community — over 40,000 hygienists and dentists across the US — recommend Burst Oral Probiotics to their own patients who struggle with bad breath, tonsil stones, and chronic gum issues. This isn't a single-doctor endorsement. It's collective authority from the people who clean teeth for a living.</p>
+    </div>
+
+    <div class="experts-grid">
+      <div class="expert-card">
+        <div class="expert-photo"></div>
+        <div class="name">Charlotte M., RDH</div>
+        <div class="title">Registered Dental Hygienist</div>
+        <div class="location">Denver, CO</div>
+        <div class="quote">"I recommend Burst probiotics to every patient who tells me their breath isn't fixed by hygiene alone."</div>
+      </div>
+      <div class="expert-card">
+        <div class="expert-photo"></div>
+        <div class="name">Natalie J., RDH</div>
+        <div class="title">Registered Dental Hygienist</div>
+        <div class="location">Austin, TX</div>
+        <div class="quote">"While taking these probiotics I have not had any issues with tonsil stones or bad breath."</div>
+      </div>
+      <div class="expert-card">
+        <div class="expert-photo"></div>
+        <div class="name">Ashlee C., RDH</div>
+        <div class="title">Registered Dental Hygienist</div>
+        <div class="location">Nashville, TN</div>
+        <div class="quote">"I was simply amazed how fast these worked. I felt my breath improved and no side effects."</div>
+      </div>
+      <div class="expert-card">
+        <div class="expert-photo"></div>
+        <div class="name">Robbin V., RDH</div>
+        <div class="title">Registered Dental Hygienist</div>
+        <div class="location">Portland, OR</div>
+        <div class="quote">"Love them! Taste is perfect and my mouth feels so much better!"</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 5. CLINICALLY PROVEN ═══════════════════ -->
+<section class="proven section section--lavender" id="s5">
+  <div class="container">
+    <div class="proven-grid">
+      <div class="proven-copy">
+        <span class="eyebrow">Clinically Proven</span>
+        <span class="benefit-num">5.</span>
+        <h2>Feel the difference in 4 weeks</h2>
+      </div>
+
+      <div class="stat-block">
+        <div class="stat-block-title">Feel Results in Just 4 Weeks</div>
+        <div class="stat-grid">
+          <div class="stat-item">
+            <div class="stat-num">85%</div>
+            <div class="stat-label">Reduced bad breath in a 4-week consumer study</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">78%</div>
+            <div class="stat-label">Reported fresher mornings within the first week</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">92%</div>
+            <div class="stat-label">Would recommend to a friend</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">40K+</div>
+            <div class="stat-label">Dental professionals recommending Burst</div>
+          </div>
+        </div>
+        <div class="stat-fine">*Based on 4-week Burst consumer studies.</div>
+      </div>
+    </div>
+
+    <div class="proven-below">
+      <h3>Rigorously tested. Honestly made.</h3>
+      <p class="body-md">Every Burst lozenge is third-party tested for purity, potency, and CFU count. We use BLIS K12 and BLIS M18 sourced directly from BLIS Technologies — the original Otago research group's commercial arm. No trace amounts. No substitutions. No hidden reformulations.</p>
+      <div class="badge-strip">
+        <span class="badge">Sugar-free</span>
+        <span class="badge">Vegetarian</span>
+        <span class="badge">Non-GMO</span>
+        <span class="badge">No SLS</span>
+        <span class="badge">No artificial sweeteners, flavors, or colors</span>
+        <span class="badge">Made in the USA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 6. INGREDIENTS GRID ═══════════════════ -->
+<section class="ingredients section">
+  <div class="container">
+    <div class="ingredients-header">
+      <span class="eyebrow">Pure. Potent. Premium.</span>
+      <h2>Every ingredient earns its place</h2>
+    </div>
+
+    <div class="ingredients-grid">
+      <div class="ingredient-card">
+        <div class="card-img"><img src="https://burstoralcare.com/cdn/shop/files/WHY-IT-WORKS-DESKTOP.png?v=1775745494" alt="Fresh breath ingredients"></div>
+        <div class="card-body">
+          <h3>Fresh Breath</h3>
+          <div class="card-sub">BLIS K12, BLIS M18</div>
+          <p>The two strains healthy mouths have — targeting the exact bacteria behind chronic bad breath.</p>
+        </div>
+      </div>
+      <div class="ingredient-card">
+        <div class="card-img"><img src="https://burstoralcare.com/cdn/shop/files/INGREDIENT-DESKTOP.png?v=1775745494" alt="Gum support ingredients"></div>
+        <div class="card-body">
+          <h3>Gum Support</h3>
+          <div class="card-sub">L. salivarius, Zinc</div>
+          <p>Supports gum tissue and reduces plaque-forming bacteria between your teeth.</p>
+        </div>
+      </div>
+      <div class="ingredient-card">
+        <div class="card-img"><img src="https://cdn.shopify.com/s/files/1/0618/5965/9931/files/probiotic_supplement_facts.png?v=1710956411" alt="Immune defense ingredients"></div>
+        <div class="card-body">
+          <h3>Immune Defense</h3>
+          <div class="card-sub">Vitamin C, Selenium, Lactoferrin</div>
+          <p>Supports the immune response in your mouth and throat — the first line of defense.</p>
+        </div>
+      </div>
+      <div class="ingredient-card">
+        <div class="card-img"><img src="https://burstoralcare.com/cdn/shop/files/Frame_14740_acf75040-f2f7-4286-bf9f-52823713060a.png?v=1773068464" alt="Microbiome balance"></div>
+        <div class="card-body">
+          <h3>Microbiome Balance</h3>
+          <div class="card-sub">6 Targeted Strains</div>
+          <p>A full microbial ecosystem, not a single-strain supplement.</p>
+        </div>
+      </div>
+      <div class="ingredient-card">
+        <div class="card-img"><img src="https://burstoralcare.com/cdn/shop/files/TESTEMONIAL-DESKTOP.png?v=1775745494" alt="Oral freshness ingredients"></div>
+        <div class="card-body">
+          <h3>Oral Freshness</h3>
+          <div class="card-sub">Fresh Mint, Xylitol</div>
+          <p>Clean, natural mint flavor. Sugar-free sweetness that doesn't feed bad bacteria.</p>
+        </div>
+      </div>
+      <div class="ingredient-card">
+        <div class="card-img"><img src="https://burstoralcare.com/cdn/shop/files/What_makes_our_Oral_Probiotics_so_special_1e95e0e3-df2c-4239-91bf-7a702ac086b6.png?v=1745953325" alt="Tissue support ingredients"></div>
+        <div class="card-body">
+          <h3>Tissue Support</h3>
+          <div class="card-sub">Vitamin D3, Lactoferrin</div>
+          <p>Supports healthy tissue turnover and the oral environment around your gums.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 7. SIMPLICITY ═══════════════════ -->
+<section class="simplicity section section--lavender">
+  <div class="container">
+    <div class="simplicity-header">
+      <span class="eyebrow">Your Daily Routine</span>
+      <h2>Three steps. One minute. Fresh breath that builds.</h2>
+    </div>
+
+    <div class="steps-row">
+      <div class="step-card">
+        <div class="step-img"><img src="https://burstoralcare.com/cdn/shop/files/1_83ba1aa1-8daa-447f-a336-68a20f3a0fe6.svg?v=1771350048" alt="Step 1 — Brush" style="width:80px;height:80px;object-fit:contain;position:relative;border-radius:0;"></div>
+        <div class="step-num-label">Step 1</div>
+        <h3>Brush like normal</h3>
+        <p>Keep your existing routine. Burst works with it, not in place of it.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-img"><img src="https://burstoralcare.com/cdn/shop/files/2_5b64ba7f-fa46-4ae2-95b4-27a8ddbbb79f.svg?v=1771350187" alt="Step 2 — Chew" style="width:80px;height:80px;object-fit:contain;position:relative;border-radius:0;"></div>
+        <div class="step-num-label">Step 2</div>
+        <h3>Chew 1–2 lozenges after brushing</h3>
+        <p>Dissolve slowly in your mouth — don't swallow whole. The strains need to coat your tongue and tonsils.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-img"><img src="https://burstoralcare.com/cdn/shop/files/3_da31c846-e67f-4465-b781-9c69073ee600.svg?v=1771350262" alt="Step 3 — Wait" style="width:80px;height:80px;object-fit:contain;position:relative;border-radius:0;"></div>
+        <div class="step-num-label">Step 3</div>
+        <h3>No food or drink for 30 minutes</h3>
+        <p>Give the strains time to colonize. Then go about your day.</p>
+      </div>
+    </div>
+
+    <div class="simplicity-note">This is not another quick cover-up. It's a daily step that supports your oral microbiome at the source. Most customers notice fresher mornings within the first week and a real shift by week four.</div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ 8. TASTE ═══════════════════ -->
+<section class="taste section">
+  <div class="container">
+    <div class="taste-inner">
+      <span class="eyebrow">Clean Mint Finish</span>
+      <h2>The only probiotic lozenge you'll actually want to take</h2>
+      <p class="body-lg">Fresh mint. Subtle sweetness from xylitol. No medicine aftertaste. No chalky texture. Just a clean lozenge that dissolves smoothly — the kind you look forward to after brushing, not the kind you force yourself to remember.</p>
+      <div class="taste-img">
+        <img src="https://burstoralcare.com/cdn/shop/files/preview_images/4f586029709644648e1a21a96af182df.thumbnail.0000000000_1024x.jpg?v=1769119006" alt="Burst Oral Probiotics product closeup">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ REVIEWS ═══════════════════ -->
+<section class="reviews-section section section--lavender">
+  <div class="container">
+    <div class="reviews-header">
+      <h2>6,000+ Verified 5-Star Reviews</h2>
+      <p class="body-md">Real stories from people who stopped suffering</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>"I tried everything — antibiotics, tonsil surgery, nasal passage correction, vitamins, mouthwashes. Nothing worked. I finally stopped suffering."</blockquote>
+        <div class="reviewer">— Sarah M.</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>"After a course of antibiotics I had months of a bad taste and a film on my tongue. Burst restored what the antibiotics wiped out. Within a few weeks my mouth felt normal again."</blockquote>
+        <div class="reviewer">— MR.</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <blockquote>"I popped and squeezed a tonsil stone after a few weeks on Burst — and there was no smell. No bad smell at all. The relief was intense."</blockquote>
+        <div class="reviewer">— James T.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ OFFER STACK ═══════════════════ -->
+<section class="offer section" id="offer">
+  <div class="container">
+    <div class="offer-inner">
+      <div style="text-align:center;margin-bottom:28px;">
+        <img src="https://burstoralcare.com/cdn/shop/files/HERO-DESKTOP_f1e8d6d3-4c66-48c2-be16-5b002ea44d03.png?v=1773259113" alt="Burst Oral Probiotics bottle and box" style="max-width:320px;margin:0 auto;filter:drop-shadow(0 8px 24px rgba(55,0,120,0.1));">
+      </div>
+      <h2>Get started with Burst Oral Probiotics</h2>
+      <p class="offer-sub">First-time purchase includes:</p>
+
+      <table class="offer-table">
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Regular</th>
+            <th>Your Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Burst Oral Probiotics (45 lozenges)</td>
+            <td>$29.99</td>
+            <td>$29.99</td>
+          </tr>
+          <tr>
+            <td><strong>Free Burst travel tin</strong></td>
+            <td>$12</td>
+            <td class="free">Free</td>
+          </tr>
+          <tr>
+            <td><strong>Free microbiome guide</strong></td>
+            <td>$8</td>
+            <td class="free">Free</td>
+          </tr>
+          <tr>
+            <td><strong>Free expedited shipping</strong></td>
+            <td>$9</td>
+            <td class="free">Free</td>
+          </tr>
+          <tr>
+            <td><strong>Total Savings</strong></td>
+            <td></td>
+            <td>$29 free</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="offer-cta">
+        <a href="https://burstoralcare.com/products/oral-probiotics" class="cta cta--full" target="_blank" rel="noopener">Claim My Welcome Kit <span class="arrow">&rarr;</span></a>
+      </div>
+      <p class="offer-fine">60-day money-back guarantee · Cancel anytime · Ships from the US</p>
+
+      <div class="offer-subs">
+        <div class="sub-option">One-time: <strong>$29.99</strong></div>
+        <div class="sub-option">Subscribe &amp; Save: <strong>$24.99</strong> <span class="save">SAVE 17%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ FAQ ═══════════════════ -->
+<section class="faq section">
+  <div class="container">
+    <h2>Questions people ask before they order</h2>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">
+          <span>I've tried other oral probiotics (Bristle, Bionaze, Hyperbiotics). Why would Burst be different?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Most competitors are at 1–3 billion CFU. Burst is at 6 billion — the concentration the research actually tested. Hyperbiotics reformulated in 2022 and removed BLIS K12 and M18 entirely. Concentration and strain-specificity are the whole game.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          <span>How long until I see results?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Most customers notice fresher mornings within the first week and a real shift by week four. Your microbiome takes 4–6 weeks to genuinely rebalance — this is why the 60-day guarantee exists.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          <span>Will this work for tonsil stones specifically?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Yes. BLIS K12 was originally studied in exactly this context — it targets the bacteria strains that form the stones. Most tonsil stone customers report fewer recurrences within 4 weeks.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          <span>Probiotics are a waste of money. I've read articles.</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Most of those articles are about <em>gut</em> probiotics, which face a different delivery problem — they have to survive stomach acid. Oral probiotics dissolve in your mouth, where they need to colonize. Different mechanism, different evidence base.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          <span>My dentist didn't recommend this. Why would I trust it over them?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Most dentists aren't trained in the oral microbiome — it's a newer area of research. Burst works directly with 40,000+ dental professionals who <em>have</em> trained in it, and they recommend Burst to their patients.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          <span>Do I have to take this forever?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">No. Many customers drop to maintenance dosing (1 lozenge every other day) after the first 6 weeks. No dependency — you're topping up strains your mouth makes less of on its own.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">
+          <span>Is it safe with my medications or conditions?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">Burst Oral Probiotics are food-grade, sugar-free, vegetarian, and non-GMO. For specific medical conditions, check with your doctor first.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ FINAL CTA ═══════════════════ -->
+<section class="final-cta">
+  <div class="container">
+    <h2>Start today. Notice the shift in a week. Stop thinking about it by month's end.</h2>
+    <p class="body-lg">You've been carrying this quietly for long enough. You don't need stronger mouthwash. You don't need to brush harder. You need to put back what your mouth has been missing.</p>
+    <a href="#offer" class="cta">Claim My Welcome Kit <span class="arrow">&rarr;</span></a>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ STICKY BAR ═══════════════════ -->
+<div class="sticky-bar" id="stickyBar">
+  <div class="s-text">
+    Starting at
+    <strong>$24.99</strong>
+  </div>
+  <a href="#offer" class="cta">Claim My Welcome Kit <span class="arrow">&rarr;</span></a>
+</div>
+
+
+<script>
+// Sticky bar
+(function(){
+  var hero=document.getElementById('hero'),bar=document.getElementById('stickyBar'),offer=document.getElementById('offer');
+  if(!hero||!bar)return;
+  function ck(){
+    var hb=hero.getBoundingClientRect().bottom;
+    var ot=offer?offer.getBoundingClientRect().top:99999;
+    if(hb<0&&ot>window.innerHeight){
+      bar.classList.add('show');
+      document.body.classList.add('has-sticky');
+    }else{
+      bar.classList.remove('show');
+      document.body.classList.remove('has-sticky');
+    }
+  }
+  window.addEventListener('scroll',ck,{passive:true});
+  ck();
+})();
+
+// FAQ
+(function(){
+  var items=document.querySelectorAll('.faq-item');
+  items.forEach(function(item){
+    var btn=item.querySelector('.faq-q'),ans=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      items.forEach(function(o){o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight='0';});
+      if(!open){item.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';}
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
